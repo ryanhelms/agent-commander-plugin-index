@@ -1,0 +1,1 @@
+{ "schema": 1, "plugins": [ { "id": "example.notes", "repository": "https://github.com/example-owner/example-notes", "name": "Notes" } ] }

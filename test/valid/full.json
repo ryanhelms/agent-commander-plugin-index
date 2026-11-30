@@ -1,0 +1,1 @@
+{ "schema": 1, "plugins": [ { "id": "example.notes", "repository": "example-owner/example-notes", "name": "Notes", "description": "Keeps notes.", "publisher_key_fingerprint": "sha256:0000000000000000000000000000000000000000000000000000000000000000", "tags": ["notes", "pages"] } ] }
