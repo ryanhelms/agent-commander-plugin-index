@@ -1,4 +1,12 @@
 {
   "schema": 1,
-  "plugins": []
+  "plugins": [
+    {
+      "id": "ryanhelms.notes",
+      "repository": "ryanhelms/agent-commander-plugin-example",
+      "name": "Example Notes",
+      "description": "A dependency-free Agent Commander demo with an in-memory Notes page. Verified release: https://github.com/ryanhelms/agent-commander-plugin-example/releases/tag/v1.0.0",
+      "publisher_key_fingerprint": "sha256:c81bd10e67526c2474511deda40f46e57a1047b1483c6e51a8360b0123ac541f"
+    }
+  ]
 }
